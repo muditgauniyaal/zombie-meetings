@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zombie-meetings"
+version = "0.1.0"
+description = "Find the recurring meetings nobody remembers the purpose of. Calendar export audit, 100% local."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mudit Gauniyal" }]
+keywords = ["calendar", "meetings", "productivity", "ics", "cli", "local-first"]
+
+[project.scripts]
+zombie-meetings = "zombie_meetings:main"
+
+[project.urls]
+Homepage = "https://github.com/muditgauniyaal/zombie-meetings"
+
+[tool.setuptools]
+py-modules = ["zombie_meetings"]
