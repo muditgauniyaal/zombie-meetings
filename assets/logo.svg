@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#7ee06b"/><stop offset="1" stop-color="#1e7a4d"/></linearGradient></defs>
+<rect width="1200" height="400" fill="#101014"/>
+<rect x="80" y="80" width="240" height="240" rx="56" fill="url(#g)"/>
+<g transform="translate(80,80)">
+      <rect x="38" y="52" width="164" height="150" rx="18" fill="#fff"/>
+      <rect x="38" y="52" width="164" height="42" rx="18" fill="#141414"/>
+      <path d="M72 34v36M168 34v36" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+      <path d="M76 126l22 22M98 126l-22 22M142 126l22 22M164 126l-22 22" stroke="#141414" stroke-width="13" stroke-linecap="round"/>
+      <path d="M88 178h64" stroke="#141414" stroke-width="12" stroke-linecap="round"/></g>
+<text x="380" y="196" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="-2">zombie-meetings</text>
+<text x="384" y="256" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="36" fill="#a7a7b3">the recurring meetings nobody remembers</text>
+<rect x="384" y="286" width="176" height="40" rx="20" fill="none" stroke="#7ee06b" stroke-width="2"/>
+<text x="472" y="313" text-anchor="middle" font-family="ui-monospace,monospace" font-size="19" letter-spacing="3" fill="#7ee06b">LOCAL ONLY</text>
+</svg>
