@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//demo//zombie-meetings//EN
+BEGIN:VEVENT
+UID:demo-1@example.com
+SUMMARY:Weekly Sync
+DTSTART:20230102T100000
+DTEND:20230102T110000
+RRULE:FREQ=WEEKLY
+ATTENDEE:mailto:a@example.com
+ATTENDEE:mailto:b@example.com
+ATTENDEE:mailto:c@example.com
+ATTENDEE:mailto:d@example.com
+ATTENDEE:mailto:e@example.com
+ATTENDEE:mailto:f@example.com
+ATTENDEE:mailto:g@example.com
+END:VEVENT
+BEGIN:VEVENT
+UID:demo-2@example.com
+SUMMARY:Client call: launch plan
+DTSTART:20261215T150000
+DTEND:20261215T160000
+DESCRIPTION:Agenda: launch dates\, owners\, risks.
+ATTENDEE:mailto:a@example.com
+ATTENDEE:mailto:b@example.com
+END:VEVENT
+END:VCALENDAR
